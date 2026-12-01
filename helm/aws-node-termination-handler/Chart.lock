@@ -1,6 +1,6 @@
 dependencies:
 - name: aws-node-termination-handler
   repository: oci://public.ecr.aws/aws-ec2/helm
-  version: 0.27.5
-digest: sha256:4c4e48439d91d36f6409f35c05221e7baff70b5cf33c5ab446c0d7fe8e369044
-generated: "2026-03-19T10:09:59.108333+01:00"
+  version: 0.27.7
+digest: sha256:ef144d0845175d71b3a465aa24691e7b3e2a924ee72b5dd7fe6e2360abeff00c
+generated: "2026-12-01T08:59:42.168257605Z"
