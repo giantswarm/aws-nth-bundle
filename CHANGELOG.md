@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-07
+
 ### Fixed
 
 - Fix the broken upstream chart link in the README: the chart moved from `aws/eks-charts` to `aws/aws-node-termination-handler`.
@@ -116,7 +118,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First release
 
-[Unreleased]: https://github.com/giantswarm/aws-nth-bundle/compare/v2.1.1...HEAD
+[Unreleased]: https://github.com/giantswarm/aws-nth-bundle/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/giantswarm/aws-nth-bundle/compare/v2.1.1...v2.2.0
 [2.1.1]: https://github.com/giantswarm/aws-nth-bundle/compare/v2.1.0...v2.1.1
 [2.1.0]: https://github.com/giantswarm/aws-nth-bundle/compare/v2.0.1...v2.1.0
 [2.0.1]: https://github.com/giantswarm/aws-nth-bundle/compare/v2.0.0...v2.0.1
