@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Use `cloudwatchevents.aws.upbound.io/v1beta2` for the EventBridge `Target`s, since the Upbound AWS providers v2 deprecate `v1beta1`.
+
 ## [2.2.0] - 2026-12-07
 
 ### Fixed
